@@ -23,7 +23,7 @@ jobs:
       SERVICE: stockpot-staging
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Google Auth
         uses: google-github-actions/auth@v3
@@ -64,7 +64,7 @@ jobs:
       SERVICE: stockpot-production
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Google Auth
         uses: google-github-actions/auth@v3
@@ -93,7 +93,7 @@ jobs:
     if: always()
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Send DORA Webhook
         run: |
