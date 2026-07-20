@@ -50,7 +50,7 @@ jobs:
             echo "has_js=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         if: steps.detect-js.outputs.has_js == 'true'
         with:
           node-version: "20"
